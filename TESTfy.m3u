@@ -1,0 +1,53 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/Et0R7SR.png" tvg-chno="" group-title="SPORTS",FOX Sports
+https://d1jzu95oc8fgt3.cloudfront.net/FOX_Sports.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/0TYonSa.png" tvg-chno="" group-title="SPORTS",TSN 1
+http://s.rocketdns.info:8080/live/monstercable/Dq6jjknxCr/3146.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/0TYonSa.png" tvg-chno="" group-title="SPORTS",TSN 2
+http://s.rocketdns.info:8080/live/monstercable/Dq6jjknxCr/3145.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/hk20fVb.png" tvg-chno="" group-title="SPORTS",NOW TV 4K
+http://starhub.pro/live/farhat-3379/67897-913379/745270.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/56aRgT7.png" tvg-chno="" group-title="SPORTS",SERVER 1
+http://wickediptv.xyz/Randall123/Randall321/340016.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/56aRgT7.png" tvg-chno="" group-title="SPORTS",SERVER 2
+http://wickediptv.xyz/Randall123/Randall321/340017.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/56aRgT7.png" tvg-chno="" group-title="SPORTS",SERVER 3
+http://wickediptv.xyz/Randall123/Randall321/340018.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/56aRgT7.png" tvg-chno="" group-title="SPORTS",SERVER 4
+http://wickediptv.xyz/Randall123/Randall321/53842.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/56aRgT7.png" tvg-chno="" group-title="SPORTS",SERVER 5
+http://wickediptv.xyz/Randall123/Randall321/340019.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/56aRgT7.png" tvg-chno="" group-title="SPORTS",SERVER 6
+http://wickediptv.xyz/Randall123/Randall321/53805.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/56aRgT7.png" tvg-chno="" group-title="SPORTS",SERVER 7
+http://163.172.64.96:2017/live/GBa19qrcQYa3/u2c8FLfgkK/234.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/56aRgT7.png" tvg-chno="" group-title="SPORTS",SERVER 8
+http://10k.lucastv.pro/2c99755ae255/gJnMAT2/465809.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/56aRgT7.png" tvg-chno="" group-title="SPORTS",SERVER 9
+http://10k.lucastv.pro/2c99755ae255/gJnMAT2/465822.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/56aRgT7.png" tvg-chno="" group-title="SPORTS",SERVER 10
+http://10k.lucastv.pro/2c99755ae255/gJnMAT2/465866.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/56aRgT7.png" tvg-chno="" group-title="SPORTS",SERVER 11
+http://10k.lucastv.pro/2c99755ae255/gJnMAT2/465864.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/56aRgT7.png" tvg-chno="" group-title="SPORTS",SERVER 12
+http://10k.lucastv.pro/2c99755ae255/gJnMAT2/465825.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/56aRgT7.png" tvg-chno="" group-title="SPORTS",SERVER 13
+http://10k.lucastv.pro/2c99755ae255/gJnMAT2/465848.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/56aRgT7.png" tvg-chno="" group-title="SPORTS",SERVER 14
+http://10k.lucastv.pro/2c99755ae255/gJnMAT2/328813.ts
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/56aRgT7.png" tvg-chno="" group-title="SPORTS",SERVER 15
+http://stream.cammonitorplus.net/1752/index.m3u8
+
+
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/fSaZto7.png" tvg-chno="" group-title="ENTERTAINMENT",GTV
+https://app.ncare.live/live-orgin/gazibdz.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/fSaZto7.png" tvg-chno="" group-title="ENTERTAINMENT",GTV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/playlist.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="" tvg-country="" tvg-logo="https://i.imgur.com/fSaZto7.png" tvg-chno="" group-title="ENTERTAINMENT",GTV
+https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
+
+
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-yrfmusic-xiaomi/playlist.m3u8
+http://tv.cloudcdn.me:80/live.ts?channelId=81&uid=10016&deviceMac=00:1A:79:20:6F:F3
+https://turnerlive.warnermediacdn.com/hls/live/586495/cnngo/cnn_slate/VIDEO_0_3564000.m3u8
